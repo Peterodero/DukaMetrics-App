@@ -1,9 +1,8 @@
 # 🏪 DukaMetrics
 
-DukaMetrics is a mobile app designed for small business owners, shopkeepers, and landlords to easily track payments, sales, and tenant or customer transactions — all from one simple, modern interface.
+DukaMetrics is a mobile app designed for small business owners and shopkeepers, to easily track payments, sales, customer debts, and customer transactions — all from one simple, modern interface.
 
 # 🚀 Features
-## 🧾 For Shop Owners
 
 -Track daily sales and expenses
 -Monitor stock/inventory
