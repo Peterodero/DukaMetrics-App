@@ -1,16 +1,19 @@
-# duka_metrics
+#🏪 DukaMetrics
 
-A new Flutter project.
+DukaMetrics is a mobile app designed for small business owners, shopkeepers, and landlords to easily track payments, sales, and tenant or customer transactions — all from one simple, modern interface.
 
-## Getting Started
+#🚀 Features
+##🧾 For Shop Owners
 
-This project is a starting point for a Flutter application.
+-Track daily sales and expenses
+-Monitor stock/inventory
+-View real-time profit summaries
+-Generate transaction reports
 
-A few resources to get you started if this is your first Flutter project:
+#💡 Future Plans
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+-Add analytics charts for sales and rent trends
+-Integrate notifications for payment reminders
+-Enable cloud sync (Firebase / MongoDB)
+-Support offline data storage
+-Add role-based access (Landlord, Shop Owner, Tenant)
